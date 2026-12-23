@@ -1,5 +1,5 @@
 {
-    "version": "0.2.1",
+    "version": "0.2.2",
     "description": "Flight simulator for hobby and high-power rockets: the hpr command line.",
     "homepage": "https://hpr.fusionspace.co",
     "license": {
@@ -8,14 +8,14 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/nrdptel/fusionspace-eridanus/releases/download/v0.2.1/fusionspace-hpr-0.2.1-x86_64-pc-windows-msvc.zip",
-            "hash": "a6871328cee4898fe3be1a7aa30af62aeb831a90a4b636a0ff85f5783d93b4c0",
-            "extract_dir": "fusionspace-hpr-0.2.1-x86_64-pc-windows-msvc"
+            "url": "https://github.com/nrdptel/fusionspace-eridanus/releases/download/v0.2.2/fusionspace-hpr-0.2.2-x86_64-pc-windows-msvc.zip",
+            "hash": "293008a4df7881d24058a70d3eb4c45ef2c06f81b84ec9fa92f33cdb12e830e3",
+            "extract_dir": "fusionspace-hpr-0.2.2-x86_64-pc-windows-msvc"
         },
         "arm64": {
-            "url": "https://github.com/nrdptel/fusionspace-eridanus/releases/download/v0.2.1/fusionspace-hpr-0.2.1-aarch64-pc-windows-msvc.zip",
-            "hash": "7a89981affe8e6106cce1991aca599044b067172ba31c63a44c93510c0c7c733",
-            "extract_dir": "fusionspace-hpr-0.2.1-aarch64-pc-windows-msvc"
+            "url": "https://github.com/nrdptel/fusionspace-eridanus/releases/download/v0.2.2/fusionspace-hpr-0.2.2-aarch64-pc-windows-msvc.zip",
+            "hash": "8a6f07d410d7d0910fc7347ff577d403e433b65d3dd087bb7c0af30065dd4bc8",
+            "extract_dir": "fusionspace-hpr-0.2.2-aarch64-pc-windows-msvc"
         }
     },
     "bin": "hpr.exe",
